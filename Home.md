@@ -1,1 +1,4 @@
-Welcome to the sandbox wiki!
+## Tips
+
+- Issueとコミットの紐付け
+- ProjectsのCardをIssueにConvertする
