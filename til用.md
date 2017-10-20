@@ -31,3 +31,50 @@ rdoc (default: 5.0.0)
 test-unit (3.2.3)
 xmlrpc (0.2.1)
 ```
+
+## 準備
+
+BundlerでGemをインストールします。
+
+今回は `rake` を使用します
+
+1. Bundlerの初期化を行います  
+  `bundle init`
+
+1. Gemfileを修正します  
+
+    ```diff
+      # frozen_string_literal: true
+      source "https://rubygems.org"
+
+      git_source(:github) {|repo_name| "https://github.com/#{repo_name}" }
+
+      # gem "rails"
+    + gem 'rake', '12.1.0'
+    ```  
+
+1. Gemをインストールします  
+  `bundle install --path=./gems`
+
+1. インストールしたGemの確認  
+  `bundle list`
+
+    ```
+    Gems included by the bundle:
+    * bundler (1.15.4)
+    * rake (12.1.0)
+    ```
+
+## 確認
+
+### `rake --version`
+
+  ⇒ `rake, version 12.0.0`
+
+    `gem list` と同一のバージョンが表示されます
+
+### `bundle exec rake --version`
+
+  ⇒ `rake, version 12.1.0`
+
+    `bundle list` と同一のバージョンが表示されます
