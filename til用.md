@@ -4,18 +4,16 @@
 
 ![What is bundle exec ?](https://github.com/jz4o/sandbox/blob/resources/what_is_bundle_exec.png)
 
-## 前提条件
+## 環境
 
-### 環境
+### ソフトウェア
 
 |ソフトウェア|バージョン|
 |---|---|
 |OS|CentOS 6.9|
 |Ruby|2.4.1|
 
-### Gems
-
-`gem list`
+### `gem list`
 
 ```
 *** LOCAL GEMS ***
@@ -75,10 +73,6 @@ BundlerでGemをインストールします。
 
   ⇒ `rake, version 12.0.0`
 
-    `gem list` と同一のバージョンが表示されます
-
 ### `bundle exec rake --version`
 
   ⇒ `rake, version 12.1.0`
-
-    `bundle list` と同一のバージョンが表示されます
