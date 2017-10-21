@@ -1,5 +1,9 @@
 # bundle exec について
 
+## 結論
+
+![What is bundle exec ?](https://github.com/jz4o/sandbox/blob/resources/what_is_bundle_exec.png)
+
 ## 前提条件
 
 ### 環境
@@ -38,10 +42,10 @@ BundlerでGemをインストールします。
 
 今回は `rake` を使用します
 
-1. Bundlerの初期化を行います  
+1. Bundlerの初期化を行います
   `bundle init`
 
-1. Gemfileを修正します  
+1. Gemfileを修正します
 
     ```diff
       # frozen_string_literal: true
@@ -51,12 +55,12 @@ BundlerでGemをインストールします。
 
       # gem "rails"
     + gem 'rake', '12.1.0'
-    ```  
+    ```
 
-1. Gemをインストールします  
+1. Gemをインストールします
   `bundle install --path=./gems`
 
-1. インストールしたGemの確認  
+1. インストールしたGemの確認
   `bundle list`
 
     ```
