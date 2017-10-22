@@ -13,7 +13,7 @@
 |OS|CentOS 6.9|
 |Ruby|2.4.1|
 
-### `gem list`
+### gem list
 
 ```
 *** LOCAL GEMS ***
@@ -38,10 +38,9 @@ xmlrpc (0.2.1)
 
 BundlerでGemをインストールします。
 
-今回は `rake` を使用します
-
 1. Bundlerの初期化を行います
-  `bundle init`
+
+    `bundle init`
 
 1. Gemfileを修正します
 
@@ -56,10 +55,12 @@ BundlerでGemをインストールします。
     ```
 
 1. Gemをインストールします
-  `bundle install --path=./gems`
+
+    `bundle install --path=./gems`
 
 1. インストールしたGemの確認
-  `bundle list`
+
+    `bundle list`
 
     ```
     Gems included by the bundle:
@@ -69,10 +70,10 @@ BundlerでGemをインストールします。
 
 ## 確認
 
-### `rake --version`
+### rake --version
 
   ⇒ `rake, version 12.0.0`
 
-### `bundle exec rake --version`
+### bundle exec rake --version
 
   ⇒ `rake, version 12.1.0`
